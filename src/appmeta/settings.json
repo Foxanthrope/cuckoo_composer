@@ -1,0 +1,141 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "language": {
+      "type": "enum",
+      "label": "Language",
+      "default": "en",
+      "options": [
+        {
+          "value": "en",
+          "label": "English"
+        },
+        {
+          "value": "fr",
+          "label": "Francais"
+        },
+        {
+          "value": "es",
+          "label": "Espanol"
+        },
+        {
+          "value": "de",
+          "label": "Deutsch"
+        },
+        {
+          "value": "it",
+          "label": "Italiano"
+        }
+      ]
+    },
+    "style": {
+      "type": "enum",
+      "label": "Style of the melodies",
+      "default": "surprise",
+      "options": [
+        {
+          "value": "surprise",
+          "label": "A surprise each hour"
+        },
+        {
+          "value": "calm",
+          "label": "Calm (pentatonic)"
+        },
+        {
+          "value": "happy",
+          "label": "Happy (major)"
+        },
+        {
+          "value": "mysterious",
+          "label": "Mysterious (minor)"
+        },
+        {
+          "value": "dreamy",
+          "label": "Dreamy (lydian)"
+        }
+      ]
+    },
+    "chime": {
+      "type": "enum",
+      "label": "Chime",
+      "default": "hour",
+      "options": [
+        {
+          "value": "hour",
+          "label": "Every hour"
+        },
+        {
+          "value": "half",
+          "label": "Every hour, and one cuckoo at half past"
+        },
+        {
+          "value": "off",
+          "label": "Off"
+        }
+      ]
+    },
+    "cuckoo": {
+      "type": "boolean",
+      "label": "The cuckoo calls the hour after the melody",
+      "default": true
+    },
+    "quiet": {
+      "type": "enum",
+      "label": "Quiet hours (no chime)",
+      "default": "22-7",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "22-7",
+          "label": "22:00 to 7:00"
+        },
+        {
+          "value": "21-8",
+          "label": "21:00 to 8:00"
+        },
+        {
+          "value": "23-9",
+          "label": "23:00 to 9:00"
+        },
+        {
+          "value": "20-8",
+          "label": "20:00 to 8:00"
+        }
+      ]
+    },
+    "source": {
+      "type": "enum",
+      "label": "The hourly chime plays",
+      "default": "new",
+      "options": [
+        {
+          "value": "new",
+          "label": "A new melody each hour"
+        },
+        {
+          "value": "saved",
+          "label": "My saved melodies, in turn"
+        }
+      ]
+    },
+    "clock": {
+      "type": "enum",
+      "label": "Clock",
+      "default": "24",
+      "options": [
+        {
+          "value": "24",
+          "label": "24-hour (14:00)"
+        },
+        {
+          "value": "12",
+          "label": "12-hour (2:00pm)"
+        }
+      ]
+    }
+  }
+}

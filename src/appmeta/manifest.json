@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "app.foxanthrope.cuckoo_composer",
+  "name": "Cuckoo Composer",
+  "version": "0.1.0",
+  "api_version": "27.12.0",
+  "description": "A cuckoo clock that composes a new melody every hour: a music box tune, then the cuckoo counts the hour.",
+  "author": "Foxanthrope",
+  "heap_size_kib": 192
+}
